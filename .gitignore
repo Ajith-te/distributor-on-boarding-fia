@@ -1,0 +1,14 @@
+# Ignore .env file
+.env
+
+# Ignore .idea directory (common for JetBrains IDEs)
+.idea
+
+# Ignore __pycache__ directory inside distributor directory
+__pycache__
+distributor/__pycache__
+distributor_logs/__pycache__
+distributor_logs/DS.logs
+
+# Ignore venv directory (virtual environment)
+venv/
